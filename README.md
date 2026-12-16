@@ -1,19 +1,13 @@
-<p align="center">
-  <img src="profile-banner.svg" alt="GitHub profile banner" width="100%" />
-</p>
+<img src="profile-banner.svg" width="100%" alt="Jay Legha · Engineering student · C++ and JavaScript" />
 
-<p align="center">
-  Exploring practical software projects, including student performance prediction in education.
-</p>
+## What I’m building
 
-<p align="center">
-  <a href="https://github.com/jaylegha2-cell/Edu-predict-student-performance-system"><strong>View the featured project →</strong></a>
-</p>
+### [Edu Predict ↗](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system)
 
----
+How much does one extra hour of study change a predicted score? I built Edu Predict to explore questions like this. It estimates a score from study time, attendance, assignment completion and practice tests.
 
-## Featured project
+In my [scoring formula](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system/blob/main/predictionEngine.js), changing study time from two hours to three adds **2.5 points** before rounding and score limits.
 
-### [Edu-predict-student-performance-system](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system)
+**Built with** `JavaScript` `Node.js` `Express` `SQLite`
 
-A project focused on predicting student performance in an education setting.
+[Explore the project →](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system) · [Read the server code](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system/blob/main/server.js)
