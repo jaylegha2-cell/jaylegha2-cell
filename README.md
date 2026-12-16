@@ -1,4 +1,4 @@
-<img src="profile-banner.svg" width="100%" alt="Jay Legha · Engineering student · C++ and JavaScript" />
+<img src="midnight.png" width="100%" alt="Jay Legha · Engineering Student · C++ / Web Development / Java" />
 
 ## What I’m building
 
