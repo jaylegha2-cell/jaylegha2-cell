@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="profile-photo.png" alt="Profile photo" width="132" />
-</p>
-
-<p align="center">
   <img src="profile-banner.svg" alt="GitHub profile banner" width="100%" />
 </p>
 
