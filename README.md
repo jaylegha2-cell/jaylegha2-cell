@@ -10,8 +10,6 @@ I'm **Jay Legha**, an IT student learning C++ and building web apps with JavaScr
 
 The four numbers on my screen are [three-digit Armstrong numbers](practice/armstrong.cpp). Cube each digit and add the results to get the original number back. For example, **1³ + 5³ + 3³ = 153**.
 
-My goal is **200+ C++ programs** as I work through data structures and algorithms. I aim for **3 hours of practice a day**.
-
 [Reverse a number](practice/reverse.cpp) · [Check a palindrome with two pointers](practice/palindrome.cpp) · [Calculate a factorial](practice/factorial.cpp)
 
 ## [Edu Predict](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system)
