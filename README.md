@@ -19,3 +19,6 @@ The four numbers on my screen are [three-digit Armstrong numbers](practice/armst
 When the prediction service is offline, the [Node.js server](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system/blob/main/server.js) falls back to a [JavaScript scoring formula](https://github.com/jaylegha2-cell/Edu-predict-student-performance-system/blob/main/predictionEngine.js). With the other inputs fixed, going from two hours to three adds **2.5 points** before rounding and the 100-point cap.
 
 `JavaScript`  `Node.js`  `Express`  `SQLite`
+
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the last 90 days, updated daily" />
